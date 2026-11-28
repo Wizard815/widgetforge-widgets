@@ -1,0 +1,15 @@
+# TEST ONLY: this pull request checks the catalog's automatic checks and is closed without merging.
+schema: 1
+id: wizard815.test-clock
+name: Test Clock (PLACEHOLDER)
+version: 0.0.1
+author: Wizard815
+description: PLACEHOLDER. A digital clock used to test the catalog checks.
+category: time
+window:
+  size: [200, 90]
+data:
+  now: { source: clock, interval: 1000 }
+ui:
+  blocks:
+    - { type: text, text: "{{ now.now | time('HH:mm:ss') }}", size: xl, weight: bold, align: center }
