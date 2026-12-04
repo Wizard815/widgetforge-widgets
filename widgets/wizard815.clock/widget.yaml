@@ -1,0 +1,53 @@
+schema: 1
+id: wizard815.clock
+name: Clock
+version: 1.0.0
+author: Wizard815
+description: PLACEHOLDER. Analog or digital clock with the date. Pick a time zone to make it a world clock; add one per city.
+category: time
+
+window:
+  size: [220, 286]
+  min_size: [140, 160]
+  layer: desktop
+  multi_instance: true
+
+style:
+  theme: glass
+  accent: "#7cc4ff"
+
+settings:
+  - { key: label, type: text, label: Label (e.g. city), default: "" }
+  - { key: timezone, type: timezone, label: Time zone (empty = this computer), default: "" }
+  - { key: analog, type: bool, label: Analog face, default: true }
+  - { key: seconds, type: bool, label: Show seconds, default: true }
+  - { key: h24, type: bool, label: 24-hour time, default: true }
+
+data:
+  now: { source: clock, interval: 1000, timezone: "{{ settings.timezone }}" }
+
+ui:
+  blocks:
+    - type: column
+      gap: 6
+      children:
+        - { type: clock, seconds: "{{ settings.seconds }}", timezone: "{{ settings.timezone }}", visible: "{{ settings.analog }}" }
+        - type: text
+          text: "{{ now.now | time('HH:mm') }}"
+          size: xxl
+          weight: bold
+          align: center
+          visible: "{{ settings.h24 }}"
+        - type: text
+          text: "{{ now.now | time('h:mm A') }}"
+          size: xxl
+          weight: bold
+          align: center
+          visible: "{{ settings.h24 | not }}"
+        - { type: text, text: "{{ now.now | date('dddd, MMMM D') }}", size: sm, align: center, color: muted }
+        - type: text
+          text: "{{ settings.label | default(settings.timezone) }}{{ settings.timezone | choose(' · ', '') }}{{ settings.timezone | zone_offset(settings.timezone) }}"
+          size: xs
+          align: center
+          color: accent
+          visible: "{{ settings.label | choose(true, settings.timezone) }}"
