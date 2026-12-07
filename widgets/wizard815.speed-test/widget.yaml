@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.speed-test
 name: Speed Test
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Measures your download and upload speed on a schedule and keeps a history chart. Uses your own LibreSpeed server (free and open source), so no outside service is involved.
 category: system
+icon: icon.svg
 
 window:
   size: [300, 210]

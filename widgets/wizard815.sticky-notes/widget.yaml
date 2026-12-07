@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.sticky-notes
 name: Sticky Notes
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Quick notes that stay on your desktop. Add as many as you like.
 category: productivity
+icon: icon.svg
 
 window:
   size: [240, 220]

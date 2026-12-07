@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.habits
 name: Habits
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Tick off daily habits and keep your streaks going. Saved on this computer only.
 category: productivity
+icon: icon.svg
 
 window:
   size: [300, 200]

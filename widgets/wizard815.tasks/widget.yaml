@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.tasks
 name: Tasks
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Your open tasks from Todoist (today and overdue, with a tick to finish them), Linear (assigned to you) or Jira (assigned to you, not done).
 category: productivity
+icon: icon.svg
 
 window:
   size: [320, 240]

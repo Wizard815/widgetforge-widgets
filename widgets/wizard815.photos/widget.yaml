@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.photos
 name: Photo Frame
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. A slideshow of the pictures in a folder you choose (and its subfolders). Nothing leaves your computer.
 category: media
+icon: icon.svg
 
 window:
   size: [320, 240]

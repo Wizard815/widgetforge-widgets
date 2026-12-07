@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.hue
 name: Hue Lights
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Switch your Philips Hue lights on and off from the desktop, straight through your Hue Bridge on your own network.
 category: home
+icon: icon.svg
 
 window:
   size: [300, 200]

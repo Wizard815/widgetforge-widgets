@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.home-assistant
 name: Home Assistant
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Your chosen Home Assistant lights, switches and sensors. Tap a light or switch to toggle it; sensors show their value.
 category: home
+icon: icon.svg
 
 window:
   size: [320, 220]

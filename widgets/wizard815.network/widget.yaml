@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.network
 name: Network
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Download and upload speed graphs, plus how long it takes to reach a server (latency), checked every few seconds.
 category: system
+icon: icon.svg
 
 window:
   size: [280, 300]

@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.mail
 name: Mail
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Unread mail count and the latest senders and subjects, for any mailbox with IMAP. Gmail and iCloud need an app password. Read-only; nothing is marked as read.
 category: productivity
+icon: icon.svg
 
 window:
   size: [300, 180]

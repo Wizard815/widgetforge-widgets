@@ -41,3 +41,7 @@ Run it yourself: `pip install pyyaml && python3 tools/build_index.py`.
 
 `download` and `icon` are relative to the index address. The app checks each download's
 size and SHA-256 against the index before it shows the install screen.
+
+## Icon credits
+
+Widget icons are from [@icons](https://github.com/Voxybuns/at-icons) by Valentin Fossati (Voxybuns) and contributors, MIT license (a copy is in each widget folder as `ICON-LICENSE.txt`).

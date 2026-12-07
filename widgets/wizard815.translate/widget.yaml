@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.translate
 name: Translator
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Translate text with LibreTranslate, which you can run on your own server for free and private translation, or use libretranslate.com with a key.
 category: tools
+icon: icon.svg
 
 window:
   size: [300, 250]

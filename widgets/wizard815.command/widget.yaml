@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.command
 name: Command Output
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Runs a command you type, every so often, and shows what it prints — like Conky or KDE's Command Output. Only the command you type yourself is ever run.
 category: system
+icon: icon.svg
 
 window:
   size: [320, 200]

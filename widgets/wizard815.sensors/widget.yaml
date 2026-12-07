@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.sensors
 name: Sensors
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Every temperature, fan speed and power reading your hardware reports. Linux for now.
 category: system
+icon: icon.svg
 
 window:
   size: [300, 300]

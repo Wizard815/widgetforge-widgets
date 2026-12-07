@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.steam-friends
 name: Steam Friends
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Which of your Steam friends are online and what they are playing. Needs your own Steam Web API key and a public friends list.
 category: games
+icon: icon.svg
 
 window:
   size: [280, 260]

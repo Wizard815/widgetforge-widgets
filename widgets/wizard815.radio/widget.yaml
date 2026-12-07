@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.radio
 name: Internet Radio
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Search thousands of radio stations from the free Radio Browser directory, star your favourites, and listen.
 category: media
+icon: icon.svg
 
 window:
   size: [300, 300]

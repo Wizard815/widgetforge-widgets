@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.live-app
 name: Live App
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Watch any web service with a JSON address (Home Assistant, Uptime Kuma, Pi-hole, Proxmox, Plex, your own). Shows up/down, response time, and up to four values you pick. Put several in a stack.
 category: system
+icon: icon.svg
 
 window:
   size: [260, 170]

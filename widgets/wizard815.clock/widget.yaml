@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.clock
 name: Clock
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Analog or digital clock with the date. Pick a time zone to make it a world clock; add one per city.
 category: time
+icon: icon.svg
 
 window:
   size: [220, 286]

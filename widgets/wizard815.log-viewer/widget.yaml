@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.log-viewer
 name: Log Viewer
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. The newest lines of a log file, or of a command such as journalctl, with errors in red and warnings in yellow.
 category: dev
+icon: icon.svg
 
 window:
   size: [420, 240]

@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.services
 name: Services
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. All your homelab services as green or red tiles in one widget, with response times. Web addresses are checked with a request; tcp://host:port checks that a port is open.
 category: system
+icon: icon.svg
 
 window:
   size: [340, 200]
