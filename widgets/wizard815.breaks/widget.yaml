@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.breaks
 name: Break Reminders
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Gentle reminders to drink water, stretch, and rest your eyes (the 20-20-20 rule). Lights up, plays a soft tone and can send a desktop notification.
 category: productivity
+icon: icon.svg
 
 window:
   size: [260, 200]

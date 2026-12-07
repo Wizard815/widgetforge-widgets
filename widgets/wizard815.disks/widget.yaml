@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.disks
 name: Drives
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Every drive with free space, type, and live read/write speed.
 category: system
+icon: icon.svg
 
 window:
   size: [340, 220]

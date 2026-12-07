@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.timer
 name: Timer
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Countdown, stopwatch, or Pomodoro focus timer. Keeps running when closed.
 category: time
+icon: icon.svg
 
 window:
   size: [220, 170]

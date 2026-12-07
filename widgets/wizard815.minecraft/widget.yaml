@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.minecraft
 name: Minecraft Server
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Whether a Minecraft (Java edition) server is up, how many players are on and who, its version and message of the day.
 category: games
+icon: icon.svg
 
 window:
   size: [280, 170]

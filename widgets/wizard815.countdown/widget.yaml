@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.countdown
 name: Countdown
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Days until a date — a trip, a release, a birthday (repeats every year if you like).
 category: time
+icon: icon.svg
 
 window:
   size: [230, 170]

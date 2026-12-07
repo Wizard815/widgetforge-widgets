@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.rss
 name: News Feed
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Headlines from any RSS or Atom feed. Click a headline to open it.
 category: info
+icon: icon.svg
 
 window:
   size: [320, 300]

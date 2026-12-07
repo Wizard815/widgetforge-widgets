@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.github
 name: GitHub
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Your GitHub notifications, pull requests waiting for your review, and the latest CI runs of a repository you pick.
 category: dev
+icon: icon.svg
 
 window:
   size: [340, 280]

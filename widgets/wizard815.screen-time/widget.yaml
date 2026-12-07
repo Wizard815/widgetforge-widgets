@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.screen-time
 name: Screen Time
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Which apps you used today and for how long. Recorded on this computer only, never sent anywhere; time away from the keyboard is not counted. Works on Windows and Linux (X11).
 category: system
+icon: icon.svg
 
 window:
   size: [300, 260]

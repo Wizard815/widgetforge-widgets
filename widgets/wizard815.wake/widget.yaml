@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.wake
 name: Wake-on-LAN
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. Buttons that wake computers on your network (a NAS, a gaming PC, a server) with a Wake-on-LAN packet. The computer must have Wake-on-LAN turned on.
 category: system
+icon: icon.svg
 
 window:
   size: [280, 150]

@@ -2,10 +2,11 @@
 schema: 1
 id: wizard815.commute
 name: Departures
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. The next buses, trams and trains from a stop, with live delays where the operator shares them. Uses a MOTIS transit server (open source; run your own or use one you have permission for).
 category: info
+icon: icon.svg
 
 window:
   size: [320, 240]

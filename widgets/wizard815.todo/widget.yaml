@@ -1,10 +1,11 @@
 schema: 1
 id: wizard815.todo
 name: To-do
-version: 1.0.0
+version: 1.0.1
 author: Wizard815
 description: PLACEHOLDER. A simple checklist. Tick things off, clear them when done.
 category: productivity
+icon: icon.svg
 
 window:
   size: [260, 300]
